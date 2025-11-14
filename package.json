@@ -1,6 +1,6 @@
 {
   "name": "@capacitor-community/speech-recognition",
-  "version": "6.0.1",
+  "version": "7.0.0",
   "description": "A native plugin for speech recognition",
   "main": "dist/plugin.cjs.js",
   "module": "dist/esm/index.js",
@@ -20,10 +20,10 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/capacitor-community/speech-recognition.git"
+    "url": "git+https://github.com/lorenzoconcas/speech-recognition.git"
   },
   "bugs": {
-    "url": "https://github.com/capacitor-community/speech-recognition/issues"
+    "url": "https://github.com/lorenzoconcas/speech-recognition/issues"
   },
   "keywords": [
     "capacitor",
